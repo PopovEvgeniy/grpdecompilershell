@@ -1,6 +1,6 @@
                                 GRP DECOMPILER SHELL
 
-                                  Version 1.2.6.1
+                                  Version 1.2.7
 
                          This software was made by Popov Evgeniy Alekseyevich
 
@@ -12,11 +12,11 @@ Windows Vista or higher for 64-bit systems
 The program description.
 
 This program is a graphic shell for GRP DECOMPILER.
-Put the executable file of GRP DECOMPILER in the GRP DECOMPILER SHELL directory before the first start.
+Put the executable file of GRP DECOMPILER to the GRP DECOMPILER SHELL directory before the first start.
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher) terms.
 
 The source code.
 
@@ -59,3 +59,4 @@ Version history.
 1.2.5: The small changes.
 1.2.6: The program has been adapted to the new version of GRP DECOMPILER.
 1.2.6.1: The documentation has been updated.
+1.2.7: The program has been adapted to the new version of GRP DECOMPILER.

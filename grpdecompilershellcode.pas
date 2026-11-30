@@ -2,7 +2,7 @@ unit grpdecompilershellcode;
 
 {
  This software was made by Popov Evgeniy Alekseyevich.
- It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher).
+ It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher) terms.
 }
 
 {$mode objfpc}
@@ -47,7 +47,7 @@ implementation
 procedure TMainWindow.window_setup();
 begin
  Application.Title:='GRP DECOMPILER SHELL';
- Self.Caption:='GRP DECOMPILER SHELL 1.2.6';
+ Self.Caption:='GRP DECOMPILER SHELL 1.2.7';
  Self.BorderStyle:=bsDialog;
  Self.Font.Name:=Screen.MenuFont.Name;
  Self.Font.Size:=14;
@@ -130,7 +130,7 @@ end;
 
 function decompile_grp(const target:string;const directory:string):string;
 var host,argument,message:string;
-var messages:array[0..7] of string=('The operation was successfully completed','The output path is empty','Cannot open the input file','Cannot create the output file','Cannot read data!','Cannot write data!','Cannot allocate memory','The invalid format');
+var messages:array[0..11] of string=('The operation was successfully completed','The output path is empty','The input file name is empty','The output file name is empty','Cannot open the input file','Cannot create the output file','Cannot close the output file correctly','Cannot read data!','Cannot write data!','Cannot allocate memory','The invalid format','The command-line arguments are invalid!');
 var status:Integer;
 begin
  message:='Cannot execute an external program';
